@@ -1,0 +1,9 @@
+[gd_resource type="LabelSettings" load_steps=2 format=3 uid="uid://c25njylm17quc"]
+
+[ext_resource type="FontFile" uid="uid://wd1t22ihswvi" path="res://assets/LuckiestGuy-Regular.ttf" id="1_1jq0t"]
+
+[resource]
+font = ExtResource("1_1jq0t")
+font_size = 96
+outline_size = 15
+outline_color = Color(0.3019608, 0.32941177, 1, 1)
